@@ -1,0 +1,194 @@
+/* Spotlight-inspired bare-bones styles. Replace with Tailwind or your
+   own design system once you start designing in earnest. */
+
+:root {
+  --bg: #fafaf9;
+  --fg: #18181b;
+  --fg-muted: #71717a;
+  --rule: #e4e4e7;
+  --accent: #0f172a;
+  --max: 44rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+.shell {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 4rem;
+}
+
+.nav a {
+  color: var(--fg-muted);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--fg);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: -0.02em;
+  margin: 0 0 1.5rem;
+  line-height: 1.1;
+}
+
+.hero p {
+  color: var(--fg-muted);
+  font-size: 1.05rem;
+  max-width: 32rem;
+}
+
+section + section {
+  margin-top: 4rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  margin: 0 0 1.25rem;
+}
+
+.archive {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.archive article {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.archive article:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.archive a {
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.archive a:hover {
+  text-decoration: underline;
+}
+
+.archive time {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+  margin-bottom: 0.25rem;
+}
+
+.archive h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.archive p {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+.project {
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  background: #fff;
+}
+
+.project h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.project p {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 28rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font: inherit;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.contact-form button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.article {
+  max-width: 38rem;
+}
+
+.article time {
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+}
+
+.article h1 {
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.article p {
+  font-size: 1rem;
+}
+
+.back {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--fg-muted);
+  text-decoration: none;
+  margin-bottom: 2rem;
+}

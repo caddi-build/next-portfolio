@@ -1,0 +1,21 @@
+{
+  "$schema": "https://caddi.build/schema/v1/caddi.json",
+  "workspace": "your-workspace-slug",
+  "project": "next-portfolio",
+  "framework": "next",
+  "environments": {
+    "production": { "branch": "main" },
+    "staging": { "branch": "staging" },
+    "development": { "branch": "dev" }
+  },
+  "forms": [{ "slug": "contact", "name": "Contact" }],
+  "domains": {
+    "production": []
+  },
+  "pinpoints": {
+    "production": false,
+    "staging": true,
+    "development": true,
+    "redact": [".user-email", "[data-private]"]
+  }
+}

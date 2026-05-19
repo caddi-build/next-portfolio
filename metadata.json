@@ -1,0 +1,10 @@
+{
+  "slug": "next-portfolio",
+  "name": "Next.js Personal Portfolio",
+  "description": "Spotlight-inspired personal site with bio, project grid, and MDX article archive.",
+  "framework": "next",
+  "tags": ["portfolio", "personal", "mdx", "next"],
+  "features": ["mdx-articles", "project-grid", "contact-form", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/next-portfolio.png",
+  "githubRepo": "caddi-build/next-portfolio"
+}
